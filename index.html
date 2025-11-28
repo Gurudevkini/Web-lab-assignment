@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Registration</title>
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        .box { width: 300px; margin: auto; }
+        input { width: 100%; padding: 8px; margin: 8px 0; }
+        button { padding: 10px; width: 100%; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>Registration Form</h2>
+
+    <form id="regForm" action="display.php" method="POST">
+        <input type="text" name="name" placeholder="Enter Name" required>
+        <input type="email" name="email" placeholder="Enter Email" required>
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+</body>
+</html>
